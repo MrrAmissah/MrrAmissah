@@ -110,7 +110,7 @@ Right now I am sharpening my work across **TypeScript**, **React**, **Next.js**,
   </tr>
   <tr>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/MrrAmissah/MrrAmissah/main/assets/projects/livelayer-control.png?v=a1b7f5b" alt="LiveLayer control dashboard preview" width="100%" />
+      <img src="https://raw.githubusercontent.com/MrrAmissah/MrrAmissah/main/assets/projects/livelayer-control.png?v=2026-12-18" alt="LiveLayer control dashboard preview" width="100%" />
       <h3>LiveLayer</h3>
       <p>Local-first OBS graphics control surface for live worship and productions, with browser-based control/output, presets, local assets, people, dynamic fields, and scripture lookup.</p>
       <p>
@@ -163,14 +163,14 @@ Right now I am sharpening my work across **TypeScript**, **React**, **Next.js**,
       <p><code>Next.js</code> <code>Prisma</code> <code>Neon</code> <code>Tailwind</code></p>
     </td>
     <td width="50%">
-      <img src="https://raw.githubusercontent.com/MrrAmissah/MrrAmissah/main/assets/projects/portfolio.png?v=2026-07-27" alt="Portfolio preview" width="100%" />
-      <h3>Portfolio</h3>
-      <p>Personal site tying together my work, skills, and contact links.</p>
+      <img src="./assets/projects/modl-storefront.png" alt="MOD.L storefront showing model-making essentials, a flowering tree, and the Landscaping, Woody, and Materials collections" width="100%" />
+      <h3>MOD.L</h3>
+      <p>A Ghanaian storefront for miniature model-making essentials, with searchable product codes, option variants, customer reviews, and WhatsApp enquiries. Studio supports catalogue management and sales administration.</p>
       <p>
-        <a href="https://prince-kofi-amissah.vercel.app">Live</a> ·
-        <a href="./portfolio">Source</a>
+        <a href="https://modlgh.onrender.com">Live</a> ·
+        <a href="https://github.com/MrrAmissah/modl">Code</a>
       </p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>Framer Motion</code></p>
+      <p><code>Python</code> <code>Django</code> <code>PostgreSQL</code> <code>Cloudflare R2</code> <code>Render</code></p>
     </td>
   </tr>
   <tr>
